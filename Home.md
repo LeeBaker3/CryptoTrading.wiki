@@ -1,7 +1,7 @@
 Welcome to the CryptoTrading wiki!
 
 # Packages Used
-sqlite3 
+sqlite3
 pandas
 os
 csv
