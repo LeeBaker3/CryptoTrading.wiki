@@ -4,4 +4,4 @@ Welcome to the CryptoTrading wiki!
 
 
 # Packages of Interest
-ccxt - CryptoCurrency eXchange Trading @https://github.com/ccxt/
+ccxt - CryptoCurrency eXchange Trading https://github.com/ccxt/
