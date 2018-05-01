@@ -1,6 +1,10 @@
 Welcome to the CryptoTrading wiki!
 
 # Packages Used
+sqlite3 
+pandas
+os
+csv
 
 
 # Packages of Interest
